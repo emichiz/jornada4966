@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap');
+
+:root{
+  --bg-fundo: #16211b;
+  --bg-meio: #2e3b27;
+  --dourado: #e8a33d;
+  --dourado-suave: #f0c072;
+  --terra: #6b4226;
+  --creme: #f2e8d5;
+  --folha: #7a9b57;
+  --erro: #b5583f;
+  --radius: 18px;
+}
+
+*{box-sizing:border-box;}
+
+body{
+  margin:0;
+  min-height:100vh;
+  font-family:'Nunito', sans-serif;
+  color:var(--creme);
+  background:
+    radial-gradient(circle at 50% 0%, #24352a 0%, var(--bg-fundo) 60%);
+  display:flex;
+  justify-content:center;
+  -webkit-tap-highlight-color: transparent;
+  overflow-x:hidden;
+}
+
+#app{
+  width:100%;
+  max-width:480px;
+  min-height:100vh;
+  padding:24px 20px 40px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.titulo{
+  font-family:'Fredoka', sans-serif;
+  font-weight:600;
+  font-size:1.5rem;
+  color:var(--dourado-suave);
+  text-align:center;
+  margin: 6px 0 2px;
+}
+
+.subtitulo{
+  font-size:.9rem;
+  opacity:.75;
+  text-align:center;
+  margin-bottom:22px;
+}
+
+/* Personagem */
+.palco-personagem{
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  background: radial-gradient(circle at 50% 40%, #3a4a34, #223226 70%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:18px;
+  box-shadow: 0 0 0 6px rgba(232,163,61,0.12), 0 12px 30px rgba(0,0,0,.35);
+}
+.palco-personagem svg{ width:120px; height:140px; }
+
+/* Trilha de lanternas (elemento-assinatura) */
+.trilha{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  justify-content:center;
+  margin: 6px 0 26px;
+  max-width:320px;
+}
+.lanterna{
+  width:16px; height:20px;
+  position:relative;
+  opacity:.25;
+  transition: opacity .3s;
+}
+.lanterna svg{width:100%;height:100%;display:block;}
+.lanterna.acesa{ opacity:1; filter: drop-shadow(0 0 4px var(--dourado)); }
+.lanterna.hoje{ opacity:1; animation: pulsar 1.6s ease-in-out infinite; }
+@keyframes pulsar{
+  0%,100%{ filter: drop-shadow(0 0 3px var(--dourado)); transform: scale(1); }
+  50%{ filter: drop-shadow(0 0 9px var(--dourado-suave)); transform: scale(1.12); }
+}
+
+/* Cartão principal */
+.cartao{
+  width:100%;
+  background: var(--bg-meio);
+  border-radius: var(--radius);
+  padding:24px 20px;
+  text-align:center;
+  box-shadow: 0 8px 24px rgba(0,0,0,.3);
+  border: 1px solid rgba(242,232,213,0.06);
+}
+
+.contador-fase{
+  font-family:'Fredoka', sans-serif;
+  color: var(--dourado);
+  font-size:.85rem;
+  letter-spacing:.5px;
+  text-transform:uppercase;
+  margin-bottom:6px;
+}
+
+.botao{
+  font-family:'Fredoka', sans-serif;
+  font-weight:600;
+  font-size:1rem;
+  background: var(--dourado);
+  color:#2a1c0c;
+  border:none;
+  border-radius: 999px;
+  padding:14px 28px;
+  margin-top:16px;
+  cursor:pointer;
+  transition: transform .15s ease;
+  width:100%;
+}
+.botao:active{ transform: scale(.96); }
+.botao:disabled{ background:#4a4a3d; color:#9a9a8c; cursor:default; }
+
+.botao.secundario{
+  background:transparent;
+  color: var(--dourado-suave);
+  border:1.5px solid var(--dourado-suave);
+}
+
+/* Labirinto */
+#grade-labirinto{
+  display:grid;
+  gap:4px;
+  margin: 12px auto 8px;
+  touch-action:none;
+}
+.celula{
+  width:38px; height:38px;
+  border-radius:8px;
+  background: rgba(242,232,213,0.04);
+}
+.celula.parede{ background: var(--terra); }
+.celula.jogador{
+  background: var(--dourado);
+  box-shadow: 0 0 10px var(--dourado);
+}
+.celula.saida{
+  background: var(--folha);
+}
+
+.controles-toque{
+  display:grid;
+  grid-template-columns: repeat(3, 56px);
+  grid-template-rows: repeat(3, 56px);
+  gap:6px;
+  margin-top:18px;
+  justify-content:center;
+}
+.controles-toque button{
+  border-radius:14px;
+  border:none;
+  background: var(--terra);
+  color: var(--creme);
+  font-size:1.3rem;
+}
+.controles-toque button:active{ background: var(--dourado); color:#2a1c0c; }
+
+/* Modal de pergunta */
+.modal-fundo{
+  position:fixed; inset:0;
+  background: rgba(10,15,11,0.82);
+  display:flex; align-items:center; justify-content:center;
+  padding:20px; z-index:10;
+}
+.modal-caixa{
+  background: var(--bg-meio);
+  border-radius: var(--radius);
+  padding:24px 20px;
+  max-width:400px;
+  width:100%;
+}
+.pergunta-texto{
+  font-family:'Fredoka', sans-serif;
+  font-size:1.05rem;
+  line-height:1.4;
+  margin-bottom:18px;
+}
+.opcao{
+  display:block;
+  width:100%;
+  text-align:left;
+  background: rgba(242,232,213,0.06);
+  border:1px solid rgba(242,232,213,0.12);
+  color:var(--creme);
+  border-radius:12px;
+  padding:12px 14px;
+  margin-bottom:10px;
+  font-family:'Nunito',sans-serif;
+  font-size:.92rem;
+  cursor:pointer;
+}
+.opcao.certa{ background: var(--folha); border-color: var(--folha); color:#12200a; }
+.opcao.errada{ background: var(--erro); border-color: var(--erro); }
+
+.mensagem-motivacional{
+  font-family:'Fredoka', sans-serif;
+  font-size:1.1rem;
+  color: var(--dourado-suave);
+  text-align:center;
+  line-height:1.5;
+  margin: 8px 0 4px;
+}
+
+.tela-espera{
+  text-align:center;
+}
+.tela-espera .icone-espera{ font-size:2.4rem; margin-bottom:10px; display:block; }

@@ -1,0 +1,72 @@
+[
+  {
+    "fase": 1,
+    "pergunta": "A Resolução CMN 4.966/2021 traz uma grande mudança na contabilização de instrumentos financeiros. Ela substitui principalmente qual normativo anterior?",
+    "opcoes": ["Resolução 2.682", "Resolução 4.557", "Circular 3.678", "Resolução 3.380"],
+    "correta": 0,
+    "mensagem": "Primeiro passo dado! Assim como você aprende um normativo novo por dia, você constrói sua carreira: um tijolo de cada vez. Continue, Thais."
+  },
+  {
+    "fase": 2,
+    "pergunta": "No modelo de perda esperada da Resolução 4.966, quando um ativo financeiro NÃO apresenta aumento significativo do risco de crédito desde o reconhecimento inicial, ele é classificado em qual estágio?",
+    "opcoes": ["Estágio 3", "Estágio 2", "Estágio 1", "Estágio 0"],
+    "correta": 2,
+    "mensagem": "Você é uma profissional incrível. Cada detalhe técnico que você domina hoje é um argumento a mais na sua promoção amanhã."
+  },
+  {
+    "fase": 3,
+    "pergunta": "O modelo de perda esperada da Resolução 4.966 é inspirado principalmente em qual norma contábil internacional?",
+    "opcoes": ["IAS 39", "IFRS 9", "IFRS 16", "IAS 37"],
+    "correta": 1,
+    "mensagem": "Ser mãe e buscar crescer profissionalmente ao mesmo tempo é uma das jornadas mais corajosas que existem. Você está indo muito bem."
+  },
+  {
+    "fase": 4,
+    "pergunta": "Qual desses fatores costuma indicar um aumento significativo do risco de crédito (migração para o Estágio 2)?",
+    "opcoes": ["Atraso relevante nos pagamentos", "Pagamento antecipado total", "Redução da taxa Selic", "Aumento do rating do país"],
+    "correta": 0,
+    "mensagem": "Seu filho de 3 anos vai crescer vendo a mãe dele como exemplo de dedicação e superação. Isso vale muito mais do que qualquer prazo apertado."
+  },
+  {
+    "fase": 5,
+    "pergunta": "No Estágio 3 da Resolução 4.966, a perda esperada de crédito é calculada considerando qual horizonte de tempo?",
+    "opcoes": ["Próximos 12 meses", "Vida inteira do instrumento (lifetime)", "Próximos 30 dias", "Não se calcula perda no Estágio 3"],
+    "correta": 1,
+    "mensagem": "Cada pequena vitória de hoje conta. Você está construindo, dia após dia, a profissional que merece ser reconhecida."
+  },
+  {
+    "fase": 6,
+    "pergunta": "A Resolução 4.966/2021 trouxe também mudanças na classificação de instrumentos financeiros em quais categorias contábeis?",
+    "opcoes": ["Custo amortizado, valor justo no resultado e valor justo em outros resultados abrangentes", "Apenas custo histórico", "Apenas valor de mercado", "Custo de reposição e valor presente líquido"],
+    "correta": 0,
+    "mensagem": "Equilibrar rotina de mãe com estudo técnico não é fácil — e você faz isso com muita competência. Continue confiando no seu ritmo."
+  },
+  {
+    "fase": 7,
+    "pergunta": "Para fins da Resolução 4.966, qual é um dos objetivos centrais do modelo de perdas esperadas em relação ao modelo anterior de perdas incorridas?",
+    "opcoes": ["Reconhecer o risco de crédito de forma mais tardia", "Antecipar o reconhecimento de perdas de crédito", "Eliminar totalmente a necessidade de provisão", "Simplificar radicalmente os relatórios contábeis"],
+    "correta": 1,
+    "mensagem": "Antecipar-se aos desafios é exatamente o que você faz todos os dias — no trabalho e como mãe. Isso é liderança de verdade."
+  },
+  {
+    "fase": 8,
+    "pergunta": "Segundo a Resolução 4.966, a reclassificação de um instrumento financeiro entre categorias contábeis geralmente ocorre quando há mudança em qual elemento?",
+    "opcoes": ["No modelo de negócios da instituição", "No humor do gestor da carteira", "Apenas na taxa Selic", "No nome do cliente"],
+    "correta": 0,
+    "mensagem": "Você tem clareza sobre onde quer chegar profissionalmente. Essa visão de longo prazo é o que separa boas profissionais de profissionais excepcionais."
+  },
+  {
+    "fase": 9,
+    "pergunta": "Qual área de uma cooperativa de crédito costuma ser mais diretamente impactada pela implementação da Resolução 4.966?",
+    "opcoes": ["Apenas o marketing", "Contabilidade, controladoria e gestão de risco de crédito", "Apenas recursos humanos", "Apenas a área de TI"],
+    "correta": 1,
+    "mensagem": "Você domina temas técnicos complexos e ainda encontra tempo para o seu filho. Isso é força e organização em nível admirável."
+  },
+  {
+    "fase": 10,
+    "pergunta": "No contexto da Resolução 4.966, o que caracteriza principalmente o Estágio 3 de um ativo financeiro?",
+    "opcoes": ["Ativo sem nenhum risco de crédito", "Ativo com evidência objetiva de perda (impairment)", "Ativo recém-concedido e sem histórico", "Ativo com garantia real apenas"],
+    "correta": 1,
+    "mensagem": "Cada fase que você conclui aqui é um lembrete: você já superou desafios difíceis antes, e vai continuar superando. Sua promoção está no caminho certo."
+  }
+]
